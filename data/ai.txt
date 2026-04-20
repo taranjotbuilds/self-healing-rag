@@ -1,0 +1,4 @@
+Machine learning is a subset of artificial intelligence (AI).
+It allows computers to learn from data and improve their performance without being explicitly programmed.
+Machine learning algorithms identify patterns in data and make predictions or decisions.
+It is used in applications like recommendation systems, speech recognition, and image classification.
